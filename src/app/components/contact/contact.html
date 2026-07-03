@@ -1,0 +1,27 @@
+<h2>Salesforce Contact</h2>
+
+<div>
+  <label>First Name</label><br>
+  <input type="text" [(ngModel)]="contact.firstName">
+
+  <br><br>
+
+  <label>Last Name</label><br>
+  <input type="text" [(ngModel)]="contact.lastName">
+
+  <br><br>
+
+  <label>Email</label><br>
+  <input type="email" [(ngModel)]="contact.email">
+
+  <br><br>
+
+  <label>Phone</label><br>
+  <input type="text" [(ngModel)]="contact.phone">
+
+  <br><br>
+
+  <button (click)="saveContact()">
+    Save
+  </button>
+</div>
