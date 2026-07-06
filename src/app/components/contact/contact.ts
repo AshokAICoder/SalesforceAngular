@@ -22,17 +22,23 @@ export class Contact {
   };
 
   saveContact() {
-
     this.service.saveContact(this.contact)
       .subscribe({
         next: () => {
-          alert("Contact Saved Successfully");
+            alert("Contact Saved Successfully");
+
+            // Clear the form
+            this.contact = {
+                firstName: '',
+                lastName: '',
+                email: '',
+                phone: ''
+            };
         },
         error: (err) => {
-          console.log(err);
+            console.log(err);
         }
-      });
-
-  }
+    });
+}
 
 }

@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "tnYm54ImaPQ=",
+  "dgSpecHash": "n74BsB9ulBY=",
   "success": true,
-  "projectFilePath": "C:\\Project\\SalesforceAssignment\\SalesforceAssignment\\SalesforceApi\\SalesforceApi.csproj",
+  "projectFilePath": "C:\\Project\\SalesforceAssignment\\SalesforceUI\\SalesforceApi\\SalesforceApi.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\rajni\\.nuget\\packages\\azure.core\\1.47.1\\azure.core.1.47.1.nupkg.sha512",
     "C:\\Users\\rajni\\.nuget\\packages\\azure.identity\\1.14.2\\azure.identity.1.14.2.nupkg.sha512",

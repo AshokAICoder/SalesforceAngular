@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SalesforceApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c78258a69ae05f9f0850512838f9a6eec9ce6573")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f3d93b100f6a8cebd4d89f8a2098828e0716ca58")]
 [assembly: System.Reflection.AssemblyProductAttribute("SalesforceApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SalesforceApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
